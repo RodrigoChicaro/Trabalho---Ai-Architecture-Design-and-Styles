@@ -277,3 +277,5 @@ Inserir imagem
 29. Nível 3: Componente (Component Diagram)
 INSERIR IMAGEM
 
+Link do Video Apresentação no Google Drive:
+https://drive.google.com/file/d/1orXIVn1xNiI8a6QXscXGkWrtQB733DGq/view?usp=sharing
